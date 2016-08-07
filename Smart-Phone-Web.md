@@ -1,0 +1,1 @@
+Smart Phone Web is currently in the layout testing phase by experimenting with jQuery UI, Sementic UI and jQuery validation scripts 
